@@ -1,3 +1,5 @@
+GitHub: https://github.com/timra9/ShipFast_Week2
+
 # Week 2 — Python for Data Engineering · ShipFast Logistics
 
 **Deadline: Sunday 20 December 2026, 23:59 (Tashkent time).** Submit on Datacademy.uz.
